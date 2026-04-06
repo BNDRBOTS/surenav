@@ -1,0 +1,11 @@
+fastapi==0.135.3
+uvicorn[standard]==0.42.0
+sqlalchemy==2.0.49
+pydantic==2.12.5
+pydantic-settings==2.11.0
+httpx==0.28.1
+osmnx==2.1.0
+shapely==2.1.1
+python-multipart==0.0.20
+pytest==8.4.1
+pytest-asyncio==1.2.0
